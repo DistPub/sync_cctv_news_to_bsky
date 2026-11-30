@@ -1,7 +1,7 @@
 name: 同步新闻联播到bsky
 on:
   schedule:
-    - cron: "*/3 11 * * *"
+    - cron: "*/5 6 * * *"
   workflow_dispatch:
 
 jobs:
